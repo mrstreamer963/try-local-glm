@@ -12,6 +12,9 @@
         "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16": {
           "name": "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16"
         },
+        "Agents-A1-4bit": {
+          "name": "Agents-A1-4bit"
+        },
         "DeepSeek-R1-Distill-Qwen-32B-MLX-8Bit": {
           "name": "DeepSeek-R1-Distill-Qwen-32B-MLX-8Bit",
         },
