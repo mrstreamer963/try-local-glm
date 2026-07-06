@@ -9,6 +9,9 @@
         "apiKey": "1234"
       },
       "models": {
+        "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16": {
+          "name": "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16"
+        },
         "Qwen3.6-35B-A3B-UD-MLX-4bit": {
           "name": "Qwen3.6-35B-A3B-UD-MLX-4bit",
           "limit": {
@@ -19,5 +22,5 @@
       }
     }
   },
-  "model": "omlx/Qwen3.6-35B-A3B-UD-MLX-4bit"
+  "model": "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16"
 }

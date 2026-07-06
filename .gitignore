@@ -1,4 +1,39 @@
-.claude
-.cline
-.clinerules
-.opencode
+# Dependencies
+node_modules/
+*.lock
+
+# Build artifacts
+dist/
+dist-ssr/
+build/
+public/dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Vue
+.vuecache/
