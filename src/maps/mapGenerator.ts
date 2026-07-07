@@ -1,6 +1,7 @@
 import { createNoise2D } from 'simplex-noise';
 import type { MapData, BiomeConfig, Cell, Biome } from '../types';
 
+export const MAP_SIZE = 256;
 export const BIOME_THRESHOLDS: BiomeConfig[] = [
   { name: 'deep_water', threshold: 0.125, color: '#1E3A8A', passable: false, terrainCost: 3 },
   { name: 'water', threshold: 0.25, color: '#3B82F6', passable: false, terrainCost: 2 },
@@ -23,15 +24,13 @@ function createSeededRandom(seed: number) {
 }
 
 export function generateMap(seed: number = Math.random() * 1000): MapData {
-  const noise2D = createNoise2D(createSeededRandom(seed));
-  const width = 32;
-  const height = 32;
+   const noise2D = createNoise2D(createSeededRandom(seed));
 
   const grid: Cell[][] = [];
 
-  for (let y = 0; y < height; y++) {
+  for (let y = 0; y < MAP_SIZE; y++) {
     const row: Cell[] = [];
-    for (let x = 0; x < width; x++) {
+    for (let x = 0; x < MAP_SIZE; x++) {
       const noiseValue = noise2D(x * NOISE_SCALE, y * NOISE_SCALE);
       const biome = getBiomeFromNoise(noiseValue);
       const cell: Cell = {
@@ -47,8 +46,8 @@ export function generateMap(seed: number = Math.random() * 1000): MapData {
   }
 
   return {
-    width,
-    height,
+    width: MAP_SIZE,
+    height: MAP_SIZE,
     seed,
     grid,
   };

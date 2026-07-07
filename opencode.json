@@ -9,6 +9,9 @@
         "apiKey": "1234"
       },
       "models": {
+        "mlx-community--Qwopus3.6-35B-A3B-Coder-8bit": {
+          "name": "mlx-community--Qwopus3.6-35B-A3B-Coder-8bit"
+        },
         "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16": {
           "name": "Qwen3-Coder-30B-A3B-Instruct-oQ4-fp16"
         },
