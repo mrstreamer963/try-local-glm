@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tactical Idle RTS - Squad Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="top-bar">
+            <h1>PMC COMMAND CENTER</h1>
+            <div class="base-resourees">
+                <div class="resource">
+                    <span class="resource-icon">⚡</span>
+                    <span class="resource-value" id="fuel">40</span>
+                    <span class="resource-label">FUEL</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">🔫</span>
+                    <span class="resource-value" id="ammo">120</span>
+                    <span class="resource-label">AMMO</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">🔧</span>
+                    <span class="resource-value" id="materials">12</span>
+                    <span class="resource-label">MATERIALS</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">🍖</span>
+                    <span class="resource-value" id="food">8</span>
+                    <span class="resource-label">FOOD</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <aside class="squad-list">
+                <div class="sidebar-header">
+                    <h2>SQUADS</h2>
+                    <button class="btn-primary" id="create-squad-btn">+ NEW</button>
+                </div>
+                <div class="squad-items" id="squad-list">
+                    <!-- Squads will be rendered here -->
+                </div>
+            </aside>
+
+            <section class="squad-detail" id="squad-detail">
+                <div class="detail-header">
+                    <h2 id="squad-name">Select a Squad</h2>
+                    <div class="squad-meta">
+                        <div class="readiness-badge" id="readiness-badge">
+                            <span class="readiness-value" id="readiness-value">0%</span>
+                            <span class="readiness-label">COMBAT READINESS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab active" data-tab="units">UNITS</button>
+                    <button class="tab" data-tab="missions">MISSIONS</button>
+                    <button class="tab" data-tab="doctrine">DOCTRINE</button>
+                </div>
+
+                <div class="tab-content" id="tab-units">
+                    <div class="units-grid" id="units-grid">
+                        <!-- Unit cards will be rendered here -->
+                    </div>
+
+                    <div class="shared-inventory" id="shared-inventory">
+                        <h3>SHARED CARGO</h3>
+                        <div class="inventory-items" id="inventory-items">
+                            <!-- Inventory items will be rendered here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-missions" style="display: none;">
+                    <div class="missions-list" id="missions-list">
+                        <!-- Missions will be rendered here -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-doctrine" style="display: none;">
+                    <div class="doctrine-section" id="doctrine-section">
+                        <div class="doctrine-selector">
+                            <label>DOCTRINE:</label>
+                            <select id="doctrine-select">
+                                <option value="">-- SELECT DOCTRINE --</option>
+                                <option value="assault">ASSAULT</option>
+                                <option value="recon">RECON</option>
+                                <option value="salvage">SALVAGE</option>
+                            </select>
+                        </div>
+                        <div class="doctrine-actions">
+                            <button class="btn-secondary" id="resupply-btn">RESUPPLY TO TEMPLATE</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="status-bar">
+            <div id="status-message">Welcome, Commander. Select a squad to begin.</div>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
